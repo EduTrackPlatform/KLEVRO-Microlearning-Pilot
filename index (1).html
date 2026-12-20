@@ -1,0 +1,662 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="dark">
+<title>Understanding negative exponents</title>
+<meta name="claude:search" content="A 90-second narrated animated math lesson on negative exponents for Digital SAT practice, branded KLEVRO, version 1.1. Seven timed scenes animate equations step by step with real MP3 voice-over, English and Arabic closed captions, play, pause, restart, volume, fullscreen and a seekable progress bar. Dark indigo digital whiteboard with magenta and cyan accents that adapts to phones, tablets and desktops. Also called an explainer video or microlearning template.">
+<meta name="generator" content="KLEVRO AI Microlearning V1.1.1">
+<link rel="icon" type="image/webp" href="assets/img/logo.webp">
+<link rel="preload" href="assets/fonts/outfit-latin-700-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/stix-two-text-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+/* KLEVRO AI Microlearning V1.1.1. Palette sampled from the KLEVRO logo. Fonts, logo and audio are local files: no external requests.
+   Layout: a design stage (1920x1080 landscape, 1080x1440 portrait) scaled to fit, with a caption panel and control dock below. */
+@font-face{font-family:'Outfit';font-weight:400;font-display:swap;src:url(assets/fonts/outfit-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:600;font-display:swap;src:url(assets/fonts/outfit-latin-600-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:700;font-display:swap;src:url(assets/fonts/outfit-latin-700-normal.woff2) format('woff2')}
+@font-face{font-family:'Outfit';font-weight:800;font-display:swap;src:url(assets/fonts/outfit-latin-800-normal.woff2) format('woff2')}
+@font-face{font-family:'STIX Two Text';font-weight:500;font-style:normal;font-display:swap;src:url(assets/fonts/stix-two-text-latin-500-normal.woff2) format('woff2')}
+@font-face{font-family:'STIX Two Text';font-weight:500;font-style:italic;font-display:swap;src:url(assets/fonts/stix-two-text-latin-500-italic.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans Arabic';font-weight:500;font-display:swap;src:url(assets/fonts/noto-sans-arabic-arabic-500-normal.woff2) format('woff2')}
+@font-face{font-family:'Noto Sans Arabic';font-weight:700;font-display:swap;src:url(assets/fonts/noto-sans-arabic-arabic-700-normal.woff2) format('woff2')}
+:root{
+  --ink:#0d0b36; --indigo:#3922b5; --violet:#661edc; --magenta:#d158fc; --blue:#3c76fc; --cyan:#43c6fd; --white:#fbfbfa; --warn:#ff8a4c;
+  --glass:rgba(255,255,255,.07); --line:rgba(255,255,255,.16); --muted:rgba(251,251,250,.76);
+  --display:'Outfit',system-ui,-apple-system,'Segoe UI',Roboto,sans-serif; --math:'STIX Two Text','Times New Roman',Georgia,serif;
+  --arabic:'Noto Sans Arabic','Segoe UI',Tahoma,'Geeza Pro','Arial',sans-serif;
+  --logo:url(assets/img/logo.webp);
+  color-scheme:dark;
+}
+html,body{height:100%;margin:0;background:var(--ink);color:var(--white);font-family:var(--display);overflow:hidden;overscroll-behavior:none;-webkit-text-size-adjust:100%;-webkit-tap-highlight-color:transparent}
+[hidden]{display:none!important}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<noscript><p style="padding:24px;font:18px sans-serif">This lesson needs JavaScript. Please enable it and reload.</p></noscript>
+
+<div class="player" id="player">
+  <div class="stagewrap" id="stagewrap">
+    <div class="stage boot" id="stage" role="img" aria-label="KLEVRO lesson: Understanding negative exponents">
+
+      <!-- Shared header -->
+      <style>
+        .hdr{position:absolute;left:72px;right:72px;top:44px;display:flex;align-items:center;justify-content:space-between;opacity:0;transition:opacity .4s}
+        .hdr.on{opacity:1}
+        .hdr .brand{display:flex;align-items:center;gap:22px}
+        .kmark{width:84px;height:84px;border-radius:22px;background:var(--logo) -19.8px -12.8px/111.9px 135.9px no-repeat;box-shadow:0 0 0 1px rgba(255,255,255,.2),0 10px 40px rgba(102,30,220,.5)}
+        .hdr .nm{font-size:34px;font-weight:700;letter-spacing:.14em}
+        .hdr .ls{font-size:26px;color:var(--muted);margin-top:2px}
+        .topic{font-size:30px;font-weight:600;padding:12px 28px;border-radius:99px;border:1px solid var(--line);background:var(--glass)}
+      </style>
+      <div class="hdr" id="hdr">
+        <div class="brand"><div class="kmark" role="img" aria-label="KLEVRO K mark"></div>
+          <div><div class="nm">KLEVRO</div><div class="ls">Understanding Negative Exponents</div></div></div>
+        <div class="topic" id="chip">Topic</div>
+      </div>
+
+      <!-- SCENE 1: logo and title -->
+      <style>
+        .logo{background:var(--logo) center/cover no-repeat;border-radius:44px;box-shadow:0 0 0 1px rgba(255,255,255,.18),0 40px 120px rgba(102,30,220,.55),0 0 160px rgba(67,198,253,.22)}
+        #s1 .logo,#s7 .logo{position:absolute;left:190px;top:190px;width:560px;height:680px}
+        .txt{position:absolute;left:880px;right:120px}
+        #s1 .txt{top:190px}
+        .eyebrow{font-size:34px;font-weight:600;letter-spacing:.06em;color:var(--cyan)}
+        h1,h2{margin:0;font-weight:800;letter-spacing:-.02em;line-height:1.04;text-wrap:balance}
+        h1{font-size:120px;margin-top:22px}
+        .grad,em{font-style:normal;background:linear-gradient(90deg,var(--magenta),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+        .rule{width:220px;height:8px;border-radius:8px;background:linear-gradient(90deg,var(--magenta),var(--cyan));margin-top:44px}
+        .sub{font-size:38px;color:var(--muted);margin-top:30px}
+      </style>
+      <section class="scene" id="s1" data-topic="">
+        <div class="logo rv pop" data-at="0.1" role="img" aria-label="KLEVRO logo"></div>
+        <div class="txt">
+          <div class="eyebrow rv" data-at="0.7">Digital SAT Foundation · Grades 10–11</div>
+          <h1 class="rv" data-at="1.2">Understanding<br><span class="grad">Negative Exponents</span></h1>
+          <div class="rule rv l" data-at="2.2"></div>
+          <div class="sub rv" data-at="2.5">Algebra micro-skill · 90 seconds</div>
+        </div>
+      </section>
+
+      <!-- SCENE 2: the question -->
+      <style>
+        .center{position:absolute;left:0;right:0;display:flex;justify-content:center}
+        .m{font-family:var(--math);font-weight:500;line-height:1;display:inline-block;white-space:nowrap}
+        .m i,.mx i{font-style:italic}
+        .m sup{font-size:.62em;line-height:0;vertical-align:.72em;margin-left:.04em}
+        .frac{display:inline-flex;flex-direction:column;align-items:center;vertical-align:middle;margin:0 .06em}
+        .frac>span{display:block;line-height:1.02}
+        .frac>span:first-child{padding:0 .14em .05em;border-bottom:.052em solid currentColor}
+        .frac>span:last-child{padding-top:.05em}
+        .eq{display:inline-block;font-family:var(--math);line-height:1}
+        .ne{position:relative;display:inline-block}
+        .ne::after{content:"";position:absolute;left:46%;top:-.14em;height:1.2em;border-left:.075em solid currentColor;transform:rotate(22deg)}
+        .arw{width:.62em;height:.31em;margin:0 .2em;vertical-align:middle;overflow:visible}
+        .c-mag{color:var(--magenta)} .c-cyan{color:var(--cyan)} .c-warn{color:var(--warn)}
+        #s2 .q{position:absolute;left:150px;right:150px;top:235px;text-align:center;font-size:104px;font-weight:700;line-height:1.14;text-wrap:balance}
+        #s2 .ex-wrap{top:660px}
+        #s2 .ex{display:inline-flex;align-items:center;gap:40px;padding:34px 80px;border-radius:44px;background:var(--glass);border:1px solid var(--line);font-size:170px}
+        .qm{color:var(--cyan);display:inline-block;animation:pulse 1.6s ease-in-out infinite}
+        @keyframes pulse{50%{transform:scale(1.12)}}
+      </style>
+      <section class="scene" id="s2" data-topic="The question">
+        <div class="q rv" data-cue="s2.q" data-dt="-0.1">Does a <em>negative exponent</em> make a positive number <em>negative</em>?</div>
+        <div class="center ex-wrap"><div class="ex rv pop" data-cue="s2.find" data-dt="0.1">
+          <span class="m">2<sup>−3</sup></span><span class="eq">=</span><span class="m qm">?</span></div></div>
+      </section>
+
+      <!-- SCENE 3: the rule -->
+      <style>
+        #s3 .fgrid{position:absolute;left:0;right:0;top:165px;display:grid;grid-template-columns:auto auto auto;justify-content:center;align-items:center;column-gap:90px;row-gap:30px}
+        #s3 .fgrid .m{font-size:185px}
+        #s3 .fgrid .eq{font-size:160px}
+        .lab{font-size:38px;font-weight:600;text-align:center;line-height:1.25}
+        .lab small{display:block;font-size:32px;font-weight:500;color:var(--muted)}
+        .mid{display:flex;flex-direction:column;align-items:center;gap:8px;color:var(--cyan)}
+        .rv.flip{transform-origin:50% 100%}
+        .sup-hl{transition:text-shadow .4s}
+        .sup-hl.on{text-shadow:0 0 28px currentColor,0 0 8px currentColor}
+        #s3 .nz-wrap{top:815px}
+        .nz{display:inline-flex;align-items:center;gap:20px;font-size:40px;font-weight:600;padding:18px 36px;border-radius:99px;border:1px solid var(--line);background:var(--glass)}
+        .nz .m{font-size:52px}
+      </style>
+      <section class="scene" id="s3" data-topic="The rule">
+        <div class="fgrid">
+          <div class="rv" data-cue="s3.recip" data-dt="0.2"><span class="m"><i>a</i><sup class="c-mag sup-hl" data-cue="s3.pos" data-dt="0.1">−<i>n</i></sup></span></div>
+          <div class="rv" data-cue="s3.formula.eq" data-dt="-0.05"><span class="eq">=</span></div>
+          <div class="rv flip" data-cue="s3.formula.frac" data-dt="0.05"><span class="m"><span class="frac"><span>1</span><span><i>a</i><sup class="c-cyan sup-hl" data-cue="s3.pos" data-dt="0.1"><i>n</i></sup></span></span></span></div>
+
+          <div class="lab c-mag rv" data-cue="s3.recip" data-dt="0.8">negative exponent</div>
+          <div class="mid rv" data-cue="s3.recip.mid" data-dt="0">
+            <svg viewBox="0 0 64 40" width="96" height="60" aria-hidden="true"><path d="M4 12h48m-10-10l10 10-10 10M60 28H12m10-10L12 28l10 10" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <div class="lab">take the reciprocal</div></div>
+          <div class="lab c-cyan rv" data-cue="s3.formula.frac" data-dt="0.7">positive exponent<small>base moves to the denominator</small></div>
+        </div>
+        <div class="center nz-wrap"><div class="nz rv pop" data-cue="s3.nonzero" data-dt="0"><span class="m"><i>a</i> <span class="ne">=</span> 0</span><span>The base can never be zero</span></div></div>
+      </section>
+
+      <!-- SCENE 4: worked example 2^-3 -->
+      <style>
+        #s4 .rows{position:absolute;left:130px;right:100px;top:185px;display:grid;row-gap:8px}
+        #s4 .row{display:grid;grid-template-columns:280px 80px 520px 1fr;column-gap:24px;align-items:center;height:228px}
+        #s4 .m,#s4 .eq{font-size:100px}
+        #s4 .row>.lhs{justify-self:end}
+        #s4 .row>.e{text-align:center}
+        .chip{background:var(--glass);border:1px solid var(--line);border-radius:26px;padding:14px 26px}
+        .chip .b{display:inline-block;font-size:32px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 16px;border-radius:99px;background:linear-gradient(90deg,var(--violet),var(--blue))}
+        .chip .t{font-size:38px;font-weight:600;margin-top:6px}
+        .chip .mm{font-family:var(--math);font-size:46px;margin-top:2px;color:var(--cyan);white-space:nowrap}
+        .mm i{font-style:italic}
+        .mm sup{font-size:.72em;line-height:0;vertical-align:.7em}
+        .mm .frac{vertical-align:middle;font-size:.9em}
+        .gl{transition:color .5s,text-shadow .5s}
+        .gl.on{color:var(--cyan);text-shadow:0 0 44px rgba(67,198,253,.65)}
+        .chk{display:inline-block;width:92px;height:92px;color:var(--cyan);vertical-align:middle;margin-left:26px}
+      </style>
+      <section class="scene" id="s4" data-topic="Worked example">
+        <div class="rows">
+          <div class="row">
+            <span class="m lhs rv" data-cue="s4.solve" data-dt="0.1">2<sup>−3</sup></span>
+            <span class="eq e rv" data-cue="s4.write" data-dt="-0.1">=</span>
+            <span class="m rv" data-cue="s4.write.frac" data-dt="0"><span class="frac"><span>1</span><span>2<sup>3</sup></span></span></span>
+            <div class="chip rv l" data-cue="s4.step1" data-dt="0"><span class="b">Step 1</span><div class="t">Apply the rule</div><div class="mm"><i>a</i><sup>−<i>n</i></sup> = <span class="frac"><span>1</span><span><i>a</i><sup><i>n</i></sup></span></span></div></div>
+          </div>
+          <div class="row">
+            <span></span>
+            <span class="eq e rv" data-cue="s4.step2.expand" data-dt="-0.1">=</span>
+            <span class="m rv" data-cue="s4.step2.expand" data-dt="0.1"><span class="frac"><span>1</span><span>2 × 2 × 2</span></span></span>
+            <div class="chip rv l" data-cue="s4.step2" data-dt="0"><span class="b">Step 2</span><div class="t">Evaluate the power</div><div class="mm">2<sup>3</sup> = 2 × 2 × 2<span class="rv" data-cue="s4.eight" data-dt="0.25">&nbsp;= 8</span></div></div>
+          </div>
+          <div class="row">
+            <span></span>
+            <span class="eq e rv" data-cue="s4.result.ans" data-dt="-0.4">=</span>
+            <span class="m rv" data-cue="s4.result.ans" data-dt="0"><span class="gl" data-cue="s4.result.ans" data-dt="0.45"><span class="frac"><span>1</span><span>8</span></span></span><svg class="chk rv pop" data-cue="s4.result.ans" data-dt="0.8" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 25l10 10 20-22" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div class="chip rv l" data-cue="s4.result.ans" data-dt="0.5"><span class="b">Answer</span><div class="mm" style="font-size:56px">2<sup>−3</sup> = <span class="frac"><span>1</span><span>8</span></span></div></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- SCENE 5: misconception -->
+      <style>
+        #s5 .card{position:absolute;top:175px;height:720px;border-radius:40px;padding:44px 52px;box-sizing:border-box;background:var(--glass);border:1px solid var(--line)}
+        #s5 .bad{left:110px;width:780px;border-color:rgba(255,138,76,.55)}
+        #s5 .good{left:1010px;width:800px;border-color:rgba(67,198,253,.55)}
+        .tag{display:inline-block;font-size:30px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:8px 20px;border-radius:99px}
+        .bad .tag{background:rgba(255,138,76,.18);color:var(--warn)}
+        .good .tag{background:rgba(67,198,253,.16);color:var(--cyan)}
+        #s5 .big{display:block;width:fit-content;font-size:132px;margin-top:70px;position:relative}
+        .strike{position:relative;display:inline-block}
+        .strike::after{content:"";position:absolute;left:-2%;top:54%;height:9px;border-radius:9px;background:var(--warn);width:0;transition:width .6s ease}
+        .strike.on::after{width:104%}
+        .note{font-size:36px;color:var(--muted);margin-top:56px;line-height:1.3}
+        .stamp{position:absolute;right:48px;top:44px;width:96px;height:96px;border-radius:50%;background:var(--warn);color:var(--ink);display:grid;place-items:center}
+        .stamp svg{width:52px;height:52px}
+        #s5 .rowa{display:flex;align-items:center;flex-wrap:wrap;gap:16px 36px;margin-top:30px}
+        #s5 .rowa .m{font-size:100px}
+        #s5 .rowa .lab{font-size:36px;color:var(--cyan);text-align:left}
+        #s5 .signs{font-size:40px;font-weight:600;margin-top:22px;display:flex;align-items:center;gap:18px}
+        #s5 .signs b{display:inline-grid;place-items:center;width:56px;height:56px;border-radius:50%;background:rgba(67,198,253,.2);color:var(--cyan);font-size:44px;flex:none}
+        #s5 .fin{margin-top:16px;font-size:104px;display:flex;align-items:center}
+        #s5 .fin .chk{width:76px;height:76px}
+      </style>
+      <section class="scene" id="s5" data-topic="Common mistake">
+        <div class="card bad rv l" data-cue="s5.think" data-dt="-0.1">
+          <span class="tag">Common mistake</span>
+          <div class="big m"><span class="strike" data-cue="s5.wrong" data-dt="0.1">2<sup>−3</sup> = −8</span></div>
+          <div class="note">Treats the negative exponent as a negative sign</div>
+          <div class="stamp rv pop" data-cue="s5.wrong" data-dt="0.1"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M12 12l24 24M36 12L12 36" fill="none" stroke="currentColor" stroke-width="6" stroke-linecap="round"/></svg></div>
+        </div>
+        <div class="card good rv r" data-cue="s5.recip" data-dt="-0.1">
+          <span class="tag">Correct idea</span>
+          <div class="rowa rv" data-cue="s5.recip" data-dt="0.3"><span class="m">2<sup>−3</sup><svg class="arw" viewBox="0 0 64 32" aria-hidden="true"><path d="M4 16h54M43 3l15 13-15 13" fill="none" stroke="currentColor" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/></svg><span class="frac"><span>1</span><span>2<sup>3</sup></span></span></span><span class="lab">reciprocal</span></div>
+          <div class="signs rv" data-cue="s5.recip.sign" data-dt="0"><b>+</b>The sign does not change</div>
+          <div class="fin m rv pop" data-cue="s5.positive" data-dt="0.8"><span class="gl" data-cue="s5.positive" data-dt="1.0">2<sup>−3</sup> = <span class="frac"><span>1</span><span>8</span></span></span><svg class="chk rv pop" data-cue="s5.positive" data-dt="1.4" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 25l10 10 20-22" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </div>
+      </section>
+
+      <!-- SCENE 6: your turn, 3^-2 -->
+      <style>
+        #s6 .prompt{position:absolute;left:0;right:0;top:130px;text-align:center}
+        #s6 .prompt .tag{background:linear-gradient(90deg,var(--violet),var(--magenta));color:var(--white)}
+        #s6 .prompt .pl{display:flex;align-items:center;justify-content:center;gap:40px;margin-top:14px}
+        #s6 .prompt .pl span.w{font-size:76px;font-weight:600}
+        #s6 .prompt .m{font-size:130px}
+        #s6 .think{position:absolute;left:50%;top:440px;margin-left:-150px;width:300px;text-align:center}
+        #s6 .think .num{position:absolute;left:0;right:0;top:48px;font-size:150px;font-weight:700;line-height:1;font-variant-numeric:tabular-nums}
+        #s6 .think svg{width:300px;height:300px;transform:rotate(-90deg)}
+        #s6 .think .tl{font-size:44px;font-weight:600;color:var(--cyan);margin-top:18px}
+        #s6 .rows{position:absolute;left:200px;right:200px;top:385px;display:grid;row-gap:10px}
+        #s6 .row{display:grid;grid-template-columns:300px 80px 320px 1fr;column-gap:24px;align-items:center;height:215px}
+        #s6 .rows .m,#s6 .rows .eq{font-size:96px}
+        #s6 .row>.lhs{justify-self:end} #s6 .row>.e{text-align:center}
+        #s6 .chip .t{font-size:38px}
+        #s6 .banner{position:absolute;left:0;right:0;top:852px;text-align:center;font-size:62px;font-weight:700}
+      </style>
+      <section class="scene" id="s6" data-topic="Your turn">
+        <div class="prompt rv" data-cue="s6.turn" data-dt="-0.1">
+          <span class="tag">Your turn</span>
+          <div class="pl"><span class="w">Simplify</span><span class="m">3<sup>−2</sup></span></div>
+        </div>
+        <div class="think rv pop" data-at="5.0" data-until="10.0">
+          <svg viewBox="0 0 220 220" aria-hidden="true"><circle cx="110" cy="110" r="100" fill="none" stroke="rgba(255,255,255,.14)" stroke-width="12"/><circle id="ring" cx="110" cy="110" r="100" fill="none" stroke="url(#rg)" stroke-width="12" stroke-linecap="round"/><defs><linearGradient id="rg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#d158fc"/><stop offset="1" stop-color="#43c6fd"/></linearGradient></defs></svg>
+          <div class="num" id="tnum">5</div>
+          <div class="tl">Think…</div>
+        </div>
+        <div class="rows">
+          <div class="row">
+            <span class="m lhs rv" data-cue="s6.apply" data-dt="0.1">3<sup>−2</sup></span>
+            <span class="eq e rv" data-cue="s6.apply.eq" data-dt="0.05">=</span>
+            <span class="m rv" data-cue="s6.apply.frac" data-dt="0"><span class="frac"><span>1</span><span>3<sup>2</sup></span></span></span>
+            <div class="chip rv l" data-cue="s6.apply" data-dt="0"><span class="b">Step 1</span><div class="t">Apply the rule</div></div>
+          </div>
+          <div class="row">
+            <span></span>
+            <span class="eq e rv" data-cue="s6.answer" data-dt="0.1">=</span>
+            <span class="m rv" data-cue="s6.answer.ans" data-dt="0"><span class="gl" data-cue="s6.answer.ans" data-dt="0.4"><span class="frac"><span>1</span><span>9</span></span></span><svg class="chk rv pop" data-cue="s6.answer.ans" data-dt="0.8" viewBox="0 0 48 48" aria-hidden="true"><path d="M9 25l10 10 20-22" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div class="chip rv l" data-cue="s6.nine" data-dt="0"><span class="b">Step 2</span><div class="t">Evaluate the power</div><div class="mm">3<sup>2</sup> = 3 × 3<span class="rv" data-cue="s6.nine.nine" data-dt="0.1">&nbsp;= 9</span></div></div>
+          </div>
+        </div>
+        <div class="banner rv" data-cue="s6.recip" data-dt="0"><em>Reciprocal, not negative.</em></div>
+      </section>
+
+      <!-- SCENE 7: closing -->
+      <style>
+        #s7 .txt{top:300px}
+        h2{font-size:118px}
+        .go{display:inline-flex;align-items:center;gap:28px;margin-top:64px;padding:30px 52px;border-radius:99px;font-size:54px;font-weight:700;background:linear-gradient(135deg,var(--violet),var(--blue));box-shadow:0 0 0 1px rgba(255,255,255,.2),0 20px 70px rgba(60,118,252,.5)}
+        .go svg{width:56px;height:56px;flex:none}
+      </style>
+      <section class="scene" id="s7" data-topic="">
+        <div class="logo rv pop" data-at="0.1" role="img" aria-label="KLEVRO logo"></div>
+        <div class="txt">
+          <h2 class="rv" data-at="0.4">Ready to Master<br><span class="grad">This Skill?</span></h2>
+          <div class="go rv pop" data-at="2.2"><span>Continue to SkillHUB</span><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M8 24h30M26 11l13 13-13 13" fill="none" stroke="currentColor" stroke-width="5.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        </div>
+      </section>
+
+      <!-- Captions (overlay, landscape), buffering badge and poster -->
+      <style>
+        .cap{position:absolute;left:0;right:0;bottom:40px;display:flex;justify-content:center;pointer-events:none}
+        .cap span{max-width:1560px;text-align:center;font-size:46px;font-weight:500;line-height:1.3;padding:14px 38px;border-radius:20px;background:rgba(8,6,40,.8);box-shadow:0 0 0 1px rgba(255,255,255,.12);opacity:0;transition:opacity .25s}
+        .cap span.show{opacity:1}
+        .poster{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:flex-end;gap:10px;padding-bottom:30px;background:linear-gradient(rgba(8,6,40,0) 60%,rgba(8,6,40,.85));transition:opacity .3s}
+        .poster.off{opacity:0;pointer-events:none}
+        .playbig{width:104px;height:104px;border-radius:50%;border:0;cursor:pointer;color:var(--white);display:grid;place-items:center;background:linear-gradient(135deg,var(--magenta),var(--violet) 45%,var(--blue));box-shadow:0 0 0 2px rgba(255,255,255,.35),0 18px 70px rgba(102,30,220,.7)}
+        .playbig svg{width:46px;height:46px;margin-left:7px}
+        .poster .pt{font-size:36px;font-weight:700}
+        .poster .ph{font-size:24px;color:var(--muted);text-align:center;padding:0 40px}
+        .poster .pv{font-size:20px;letter-spacing:.14em;color:var(--cyan);font-weight:600;text-transform:uppercase}
+        .buf{position:absolute;left:50%;top:50%;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:10px solid rgba(255,255,255,.2);border-top-color:var(--cyan);animation:spin 1s linear infinite;opacity:0;transition:opacity .2s;pointer-events:none}
+        .buf.on{opacity:1}
+        @keyframes spin{to{transform:rotate(360deg)}}
+      </style>
+      <div class="cap" id="capwrap"><span id="cap" aria-hidden="true"></span></div>
+      <div class="buf" id="buf" role="status" aria-label="Loading audio"></div>
+      <div class="poster" id="poster">
+        <button class="playbig" id="bBig" aria-label="Play the lesson"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l15-8.5z" fill="currentColor"/></svg></button>
+        <div class="pt">Play the 90-second lesson</div>
+        <div class="ph" id="phint">Tap Play to start the voice-over. Captions: English or Arabic.</div>
+        <div class="pv">KLEVRO AI Microlearning · V1.1.1</div>
+      </div>
+    </div>
+  </div>
+
+  <div class="capPanel" id="capPanel" aria-hidden="true"></div>
+
+  <style>
+    .player{height:100%;height:100dvh;display:flex;flex-direction:column;background:var(--ink);position:relative}
+    .player.fs{position:fixed;inset:0;z-index:2147483000;height:100%;height:100dvh}
+    .stagewrap{flex:1;min-height:0;position:relative;overflow:hidden;background:#07062a}
+    .stage{position:absolute;left:50%;top:50%;width:1920px;height:1080px;transform:translate(-50%,-50%) scale(var(--s,.3));overflow:hidden;user-select:none;-webkit-user-select:none;
+      background:radial-gradient(900px 700px at 12% 8%,rgba(209,88,252,.28),transparent 60%),radial-gradient(1000px 800px at 94% 96%,rgba(67,198,253,.22),transparent 60%),linear-gradient(160deg,#15154d 0%,#241b63 55%,#2b1a79 100%)}
+    .stage::before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.11) 1.6px,transparent 1.7px);background-size:48px 48px;opacity:.55}
+    .stage.boot *{transition:none!important}
+    .scene{position:absolute;inset:0;opacity:0;visibility:hidden;transition:opacity .35s ease,visibility 0s .35s}
+    .scene.on{opacity:1;visibility:visible;transition:opacity .45s ease .3s,visibility 0s}
+    .rv{opacity:0;transform:translateY(22px);transition:opacity .55s ease,transform .6s cubic-bezier(.2,.8,.2,1)}
+    .rv.l{transform:translateX(-56px)} .rv.r{transform:translateX(56px)} .rv.pop{transform:scale(.86)} .rv.flip{transform:perspective(900px) rotateX(-85deg)}
+    .rv.on{opacity:1;transform:none}
+    span.rv,svg.rv{display:inline-block}
+
+    /* caption text styles (overlay and panel) */
+    .mx{unicode-bidi:isolate;direction:ltr;font-family:var(--math);font-size:1.12em;white-space:nowrap}
+    .mx sup{font-size:.62em;line-height:0;vertical-align:.7em}
+    [dir=rtl]{font-family:var(--arabic);font-weight:500;line-height:1.5}
+    .capPanel{display:none;min-height:82px;box-sizing:border-box;padding:10px 16px;align-items:center;justify-content:center;text-align:center;background:#0a0830;border-top:1px solid var(--line);font-size:clamp(18px,4.8vw,26px);font-weight:500;line-height:1.4}
+    .player.pm .capPanel{display:flex}
+    .player.cc-off .capPanel,.player.cc-off .cap{display:none}
+    .player.pm .cap{display:none}
+
+    /* controls */
+    .controls{display:flex;flex-direction:column;gap:8px;padding:10px 14px calc(10px + env(safe-area-inset-bottom));padding-left:max(14px,env(safe-area-inset-left));padding-right:max(14px,env(safe-area-inset-right));background:#0a0830;border-top:1px solid var(--line)}
+    .rowbar{display:flex;align-items:center;gap:12px}
+    .rowbtns{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+    .time{font:600 14px var(--display);color:var(--muted);font-variant-numeric:tabular-nums;min-width:38px;text-align:center}
+    .bar{position:relative;flex:1 1 auto;min-width:80px;height:10px;border-radius:99px;background:rgba(255,255,255,.18);cursor:pointer;touch-action:none}
+    .bar::before{content:"";position:absolute;inset:-18px 0}
+    .bar .fill{position:absolute;inset:0;border-radius:99px;background:linear-gradient(90deg,var(--magenta),var(--cyan));transform-origin:0 50%;transform:scaleX(0)}
+    .bar .tick{position:absolute;top:-3px;width:2px;height:16px;background:rgba(255,255,255,.5);border-radius:2px}
+    .bar .knob{position:absolute;top:50%;width:22px;height:22px;margin:-11px 0 0 -11px;border-radius:50%;background:var(--white);box-shadow:0 2px 10px rgba(0,0,0,.5)}
+    .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-width:44px;height:44px;padding:0 14px;border-radius:12px;border:1px solid var(--line);background:rgba(255,255,255,.08);color:var(--white);font:600 15px var(--display);cursor:pointer;touch-action:manipulation;-webkit-user-select:none;user-select:none}
+    .btn:hover{background:rgba(255,255,255,.15)}
+    .btn:focus-visible,.bar:focus-visible,.seg button:focus-visible,.playbig:focus-visible,#vol:focus-visible{outline:3px solid var(--cyan);outline-offset:2px}
+    .btn.primary{background:linear-gradient(135deg,var(--violet),var(--blue));border-color:transparent;min-width:112px}
+    .btn.icon{padding:0;width:44px}
+    .btn svg{width:22px;height:22px;flex:none}
+    .btn[aria-pressed="true"]{background:rgba(67,198,253,.2);border-color:rgba(67,198,253,.6)}
+    .vol{display:inline-flex;align-items:center;gap:2px}
+    #vol{width:84px;height:44px;margin:0;accent-color:var(--cyan);touch-action:manipulation;background:transparent}
+    .seg{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:12px;overflow:hidden;background:rgba(255,255,255,.06)}
+    .seg .cci{width:20px;height:20px;margin:0 2px 0 10px;color:var(--muted);flex:none}
+    .seg button{min-width:44px;height:44px;padding:0 10px;border:0;background:transparent;color:var(--white);font:700 14px var(--display);cursor:pointer;touch-action:manipulation}
+    .seg button[aria-pressed="true"]{background:linear-gradient(135deg,var(--violet),var(--blue))}
+    .sname{font:600 15px var(--display);color:var(--cyan);margin-left:auto;padding-right:6px}
+    .msg{font:500 14px var(--display);color:var(--warn);flex-basis:100%}
+    .msg[hidden]{display:none}
+    .audiohelp{display:flex;align-items:center;gap:8px;margin-left:auto;font-size:13px}
+    .audiohelp .soundretry{min-width:0;height:34px;padding:0 9px;font-size:13px}
+    .audiohelp a{color:var(--cyan);white-space:nowrap;text-decoration:underline}
+    @media(max-width:560px){.audiohelp{flex-basis:100%;justify-content:center;margin-left:0}}
+    @media(max-height:520px) and (orientation:landscape){.audiohelp{display:none}}
+    @media (max-width:560px){.lbl{display:none}.btn.primary{min-width:52px;padding:0}.sname{display:none}#vol{width:64px}.seg .cci{display:none}.rowbtns{justify-content:space-between}}
+    @media (max-height:520px) and (orientation:landscape){
+      .controls{flex-direction:row;align-items:center;gap:10px;padding-top:6px;padding-bottom:calc(6px + env(safe-area-inset-bottom))}
+      .rowbar{flex:1}.rowbtns{flex-wrap:nowrap}.sname,.lbl,.seg .cci{display:none}.btn.primary{min-width:48px;padding:0}.btn,.seg button{height:42px}#vol{width:60px;height:42px}}
+
+    /* PORTRAIT stage (phones and tablets held upright): 1080x1440 design canvas, reflowed scenes */
+    .stage.p{width:1080px;height:1440px}
+    .stage.p .hdr{left:44px;right:44px;top:36px}
+    .stage.p .kmark{width:72px;height:72px;border-radius:19px;background-size:95.9px 116.5px;background-position:-16.9px -11px}
+    .stage.p .hdr .nm{font-size:30px}.stage.p .hdr .ls{font-size:22px}.stage.p .topic{font-size:26px;padding:10px 22px}
+    .stage.p #s1 .logo,.stage.p #s7 .logo{left:300px;top:150px;width:480px;height:583px}
+    .stage.p .txt{left:50px;right:50px;text-align:center}
+    .stage.p #s1 .txt{top:790px}
+    .stage.p .eyebrow{font-size:34px}
+    .stage.p h1{font-size:88px}
+    .stage.p .rule{margin:34px auto 0}
+    .stage.p .sub{font-size:38px}
+    .stage.p #s2 .q{left:60px;right:60px;top:330px;font-size:84px}
+    .stage.p #s2 .ex-wrap{top:930px}
+    .stage.p #s2 .ex{font-size:150px;padding:28px 60px;gap:30px}
+    .stage.p #s3 .fgrid{top:400px;column-gap:40px}
+    .stage.p #s3 .fgrid .m{font-size:150px}
+    .stage.p #s3 .fgrid .eq{font-size:130px}
+    .stage.p #s3 .lab{font-size:34px;max-width:300px}
+    .stage.p #s3 .lab small{font-size:34px}
+    .stage.p #s3 .nz-wrap{top:1010px}
+    .stage.p #s3 .nz{font-size:34px;padding:16px 30px;gap:16px}
+    .stage.p #s3 .nz .m{font-size:46px}
+    .stage.p #s4 .rows{left:60px;right:60px;top:190px;row-gap:34px}
+    .stage.p #s4 .row{grid-template-columns:230px 70px 1fr;grid-template-rows:auto auto;height:auto;column-gap:16px;row-gap:12px}
+    .stage.p #s4 .m,.stage.p #s4 .eq{font-size:104px}
+    .stage.p .chip{grid-column:1/-1;display:flex;flex-wrap:wrap;align-items:center;gap:6px 20px;padding:14px 24px}
+    .stage.p .chip .b{font-size:34px}
+    .stage.p .chip .t{font-size:36px;margin-top:0}
+    .stage.p .chip .mm{font-size:46px;margin-top:0}
+    .stage.p #s4 .chip .mm[style]{font-size:52px!important}
+    .stage.p .chk{width:76px;height:76px;margin-left:18px}
+    .stage.p #s5 .card{left:70px;width:940px}
+    .stage.p #s5 .bad{top:150px;height:450px}
+    .stage.p #s5 .good{top:640px;height:730px}
+    .stage.p #s5 .big{font-size:112px;margin-top:50px}
+    .stage.p #s5 .tag,.stage.p #s6 .prompt .tag{font-size:34px}
+    .stage.p #s5 .note{font-size:36px;margin-top:40px}
+    .stage.p #s5 .rowa{margin-top:36px}.stage.p #s5 .rowa .m{font-size:92px}.stage.p #s5 .rowa .lab{font-size:36px}
+    .stage.p #s5 .signs{font-size:38px;margin-top:24px}
+    .stage.p #s5 .fin{font-size:100px;margin-top:22px}.stage.p #s5 .fin .chk{width:72px;height:72px}
+    .stage.p #s6 .prompt{top:140px}
+    .stage.p #s6 .prompt .pl span.w{font-size:64px}.stage.p #s6 .prompt .m{font-size:116px}
+    .stage.p #s6 .think{top:450px}
+    .stage.p #s6 .rows{left:60px;right:60px;top:420px;row-gap:40px}
+    .stage.p #s6 .row{grid-template-columns:230px 70px 1fr;grid-template-rows:auto auto;height:auto;column-gap:16px;row-gap:12px}
+    .stage.p #s6 .rows .m,.stage.p #s6 .rows .eq{font-size:104px}
+    .stage.p #s6 .chip .t{font-size:36px}
+    .stage.p #s6 .banner{top:1120px;font-size:54px}
+    .stage.p #s7 .txt{top:830px}
+    .stage.p h2{font-size:84px}
+    .stage.p .go{font-size:42px;padding:24px 42px;margin-top:46px;gap:20px}.stage.p .go svg{width:44px;height:44px}
+    .stage.p .cap{display:none}
+    .stage.p .poster .pt{font-size:40px}.stage.p .poster .ph{font-size:27px}
+    .stage.p .buf{width:140px;height:140px;margin:-70px 0 0 -70px}
+  </style>
+  <div class="controls" id="controls">
+    <div class="rowbar">
+      <span class="time" id="tcur">0:00</span>
+      <div class="bar" id="bar" role="slider" tabindex="0" aria-label="Lesson progress" aria-valuemin="0" aria-valuemax="90" aria-valuenow="0" aria-valuetext="0:00 of 1:30">
+        <div class="fill" id="fill"></div><div class="knob" id="knob" style="left:0%"></div></div>
+      <span class="time" id="tdur">1:30</span>
+    </div>
+    <div class="rowbtns">
+      <button class="btn primary" id="bPlay" aria-label="Play">
+        <svg id="icPlay" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3.5v17l15-8.5z" fill="currentColor"/></svg>
+        <svg id="icPause" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M6 4h4.5v16H6zM13.5 4H18v16h-4.5z" fill="currentColor"/></svg>
+        <span class="lbl" id="playLbl">Play</span></button>
+      <button class="btn icon" id="bRestart" aria-label="Restart" title="Restart"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5a7 7 0 1 1-6.7 9" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/><path d="M12 1.5v7L6.5 5z" fill="currentColor"/></svg></button>
+      <div class="vol">
+        <button class="btn icon" id="bMute" aria-pressed="false" aria-label="Mute" title="Mute / unmute">
+          <svg id="icVol" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16 8.5a5 5 0 0 1 0 7M18.5 6a8.5 8.5 0 0 1 0 12" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+          <svg id="icMute" viewBox="0 0 24 24" aria-hidden="true" hidden><path d="M4 9v6h4l5 4V5L8 9z" fill="currentColor"/><path d="M16.5 9.5l5 5M21.5 9.5l-5 5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg></button>
+        <input type="range" id="vol" min="0" max="1" step="0.05" value="1" aria-label="Volume">
+      </div>
+      <div class="seg" id="seg" role="group" aria-label="Closed captions">
+        <svg class="cci" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3" fill="none" stroke="currentColor" stroke-width="2"/><path d="M10 10.5a2.2 2.2 0 1 0 0 3M16.5 10.5a2.2 2.2 0 1 0 0 3" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+        <button type="button" data-cc="off" aria-pressed="false" aria-label="Captions off">OFF</button>
+        <button type="button" data-cc="en" aria-pressed="true" aria-label="English captions">EN</button>
+        <button type="button" data-cc="ar" aria-pressed="false" aria-label="Arabic captions">AR</button>
+      </div>
+      <button class="btn icon" id="bFull" aria-label="Fullscreen" title="Fullscreen"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      <span class="sname" id="sname" aria-hidden="true">Title</span>
+      <div class="msg" id="msg" role="status" hidden></div>
+      <div class="audiohelp" id="audiohelp"><button type="button" class="btn soundretry" id="bSound" aria-label="Retry narration sound">Retry sound</button><a href="assets/audio/narration.mp3" target="_blank" rel="noopener" title="Open the voice-over directly in your browser">Open MP3</a></div>
+    </div>
+  </div>
+  <audio id="narr" src="assets/audio/narration.mp3" preload="metadata" playsinline webkit-playsinline></audio>
+</div>
+
+<script>
+/* ===== KLEVRO AI Microlearning V1.1.1 =====
+   TIMELINE is generated by tools/build_audio.py from tools/narration.json: scene windows, the measured start/end
+   of every narrated phrase, word-level marks and the EN/AR caption HTML.
+   Visuals bind to the audio with data-cue="phraseId[.mark]" data-dt="seconds offset"; data-at="seconds" is scene-relative. */
+const TIMELINE = {"title": "Understanding Negative Exponents", "total": 90, "scenes": [{"id": "s1", "name": "Title", "start": 0, "end": 5}, {"id": "s2", "name": "The question", "start": 5, "end": 15}, {"id": "s3", "name": "The rule", "start": 15, "end": 30}, {"id": "s4", "name": "Worked example", "start": 30, "end": 50}, {"id": "s5", "name": "Common mistake", "start": 50, "end": 65}, {"id": "s6", "name": "Your turn", "start": 65, "end": 85}, {"id": "s7", "name": "Closing", "start": 85, "end": 90}], "cues": [{"id": "s1.welcome", "scene": "s1", "start": 0.6, "end": 3.959, "en": "Welcome to KLEVRO. Understanding negative exponents.", "ar": "مرحبًا بكم في <bdi dir=\"ltr\" class=\"mx\">KLEVRO</bdi>. فهم الأسس السالبة.", "say": "Welcome to Klevro. Understanding negative exponents."}, {"id": "s2.here", "scene": "s2", "start": 5.4, "end": 6.508, "en": "Here is a question.", "ar": "إليكم سؤالًا.", "say": "Here is a question."}, {"id": "s2.q", "scene": "s2", "start": 6.808, "end": 10.155, "en": "Does a negative exponent make a positive number negative?", "ar": "هل يجعل الأس السالب العدد الموجب سالبًا؟", "say": "Does a negative exponent make a positive number negative?"}, {"id": "s2.find", "scene": "s2", "start": 11.2, "end": 12.204, "en": "Let’s find out.", "ar": "لنكتشف ذلك.", "say": "Let’s find out."}, {"id": "s3.rule", "scene": "s3", "start": 15.3, "end": 16.282, "en": "Here is the rule.", "ar": "إليكم القاعدة.", "say": "Here is the rule."}, {"id": "s3.recip", "scene": "s3", "start": 16.582, "end": 19.454, "en": "A negative exponent means take the reciprocal.", "ar": "الأس السالب يعني أخذ المقلوب.", "say": "A negative exponent means take the reciprocal."}, {"id": "s3.formula", "scene": "s3", "start": 19.804, "end": 22.913, "en": "<bdi dir=\"ltr\" class=\"mx\"><i>a</i><sup>−<i>n</i></sup></bdi> equals 1 over <bdi dir=\"ltr\" class=\"mx\"><i>a</i><sup><i>n</i></sup></bdi>,", "ar": "أي إن <bdi dir=\"ltr\" class=\"mx\"><i>a</i><sup>−<i>n</i></sup> = 1 / <i>a</i><sup><i>n</i></sup></bdi>،", "say": "{a} to the negative {n} equals one over {a} to the {n},"}, {"id": "s3.nonzero", "scene": "s3", "start": 23.263, "end": 24.61, "en": "where <bdi dir=\"ltr\" class=\"mx\"><i>a</i> <span class=\"ne\">=</span> 0</bdi>.", "ar": "حيث الأساس <bdi dir=\"ltr\" class=\"mx\"><i>a</i></bdi> لا يساوي صفرًا.", "say": "where {a} is not zero."}, {"id": "s3.pos", "scene": "s3", "start": 24.96, "end": 26.793, "en": "The exponent becomes positive.", "ar": "ويصبح الأس موجبًا.", "say": "The exponent becomes positive."}, {"id": "s4.solve", "scene": "s4", "start": 30.4, "end": 32.375, "en": "Let’s solve <bdi dir=\"ltr\" class=\"mx\">2<sup>−3</sup></bdi>.", "ar": "لنحلّ <bdi dir=\"ltr\" class=\"mx\">2<sup>−3</sup></bdi>.", "say": "Let’s solve two to the negative three."}, {"id": "s4.step1", "scene": "s4", "start": 32.875, "end": 34.513, "en": "Step 1: apply the rule.", "ar": "الخطوة الأولى: نطبّق القاعدة.", "say": "Step one: apply the rule."}, {"id": "s4.write", "scene": "s4", "start": 34.763, "end": 37.142, "en": "Write 1 over <bdi dir=\"ltr\" class=\"mx\">2<sup>3</sup></bdi>.", "ar": "نكتب <bdi dir=\"ltr\" class=\"mx\">1 / 2<sup>3</sup></bdi>.", "say": "Write one over two to the positive three."}, {"id": "s4.step2", "scene": "s4", "start": 37.742, "end": 40.664, "en": "Step 2: <bdi dir=\"ltr\" class=\"mx\">2<sup>3</sup></bdi> is <bdi dir=\"ltr\" class=\"mx\">2 × 2 × 2</bdi>,", "ar": "الخطوة الثانية: <bdi dir=\"ltr\" class=\"mx\">2<sup>3</sup></bdi> تساوي <bdi dir=\"ltr\" class=\"mx\">2 × 2 × 2</bdi>،", "say": "Step two: two cubed is two times two times two,"}, {"id": "s4.eight", "scene": "s4", "start": 40.814, "end": 41.775, "en": "which is 8.", "ar": "أي <bdi dir=\"ltr\" class=\"mx\">8</bdi>.", "say": "which is eight."}, {"id": "s4.result", "scene": "s4", "start": 42.325, "end": 44.943, "en": "So <bdi dir=\"ltr\" class=\"mx\">2<sup>−3</sup></bdi> equals <bdi dir=\"ltr\" class=\"mx\">1 / 8</bdi>.", "ar": "إذن <bdi dir=\"ltr\" class=\"mx\">2<sup>−3</sup> = 1 / 8</bdi>.", "say": "So two to the negative three equals one eighth."}, {"id": "s5.think", "scene": "s5", "start": 50.4, "end": 54.017, "en": "Many students think <bdi dir=\"ltr\" class=\"mx\">2<sup>−3</sup> = −8</bdi>.", "ar": "يظن كثير من الطلاب أن <bdi dir=\"ltr\" class=\"mx\">2<sup>−3</sup> = −8</bdi>.", "say": "Many students think two to the negative three equals negative eight."}, {"id": "s5.wrong", "scene": "s5", "start": 54.517, "end": 55.587, "en": "That is incorrect.", "ar": "وهذا غير صحيح.", "say": "That is incorrect."}, {"id": "s5.recip", "scene": "s5", "start": 56.087, "end": 59.849, "en": "A negative exponent means reciprocal, not a change of sign.", "ar": "الأس السالب يعني المقلوب، وليس تغيير الإشارة.", "say": "A negative exponent means reciprocal, not a change of sign."}, {"id": "s5.positive", "scene": "s5", "start": 60.349, "end": 62.854, "en": "The answer stays positive: <bdi dir=\"ltr\" class=\"mx\">1 / 8</bdi>.", "ar": "تبقى الإجابة موجبة: <bdi dir=\"ltr\" class=\"mx\">1 / 8</bdi>.", "say": "The answer stays positive: one eighth."}, {"id": "s6.turn", "scene": "s6", "start": 65.4, "end": 68.269, "en": "Your turn. Simplify <bdi dir=\"ltr\" class=\"mx\">3<sup>−2</sup></bdi>.", "ar": "حان دورك. بسّط <bdi dir=\"ltr\" class=\"mx\">3<sup>−2</sup></bdi>.", "say": "Your turn. Simplify three to the negative two."}, {"id": "s6.pause", "scene": "s6", "start": 68.619, "end": 69.654, "en": "Pause and try it.", "ar": "توقّف وحاول الحل.", "say": "Pause and try it."}, {"id": "s6.apply", "scene": "s6", "start": 75.3, "end": 77.658, "en": "Apply the rule: <bdi dir=\"ltr\" class=\"mx\">1 / 3<sup>2</sup></bdi>.", "ar": "نطبّق القاعدة: <bdi dir=\"ltr\" class=\"mx\">1 / 3<sup>2</sup></bdi>.", "say": "Apply the rule: one over three squared."}, {"id": "s6.nine", "scene": "s6", "start": 78.108, "end": 79.371, "en": "<bdi dir=\"ltr\" class=\"mx\">3<sup>2</sup></bdi> is <bdi dir=\"ltr\" class=\"mx\">9</bdi>.", "ar": "<bdi dir=\"ltr\" class=\"mx\">3<sup>2</sup></bdi> تساوي <bdi dir=\"ltr\" class=\"mx\">9</bdi>.", "say": "Three squared is nine."}, {"id": "s6.answer", "scene": "s6", "start": 79.821, "end": 81.435, "en": "So the answer is <bdi dir=\"ltr\" class=\"mx\">1 / 9</bdi>.", "ar": "إذن الناتج هو <bdi dir=\"ltr\" class=\"mx\">1 / 9</bdi>.", "say": "So the answer is one ninth."}, {"id": "s6.recip", "scene": "s6", "start": 81.835, "end": 83.499, "en": "Reciprocal, not negative.", "ar": "مقلوب، وليس سالبًا.", "say": "Reciprocal, not negative."}, {"id": "s7.close", "scene": "s7", "start": 85.3, "end": 88.198, "en": "Ready to master this skill? Continue to SkillHUB.", "ar": "هل أنت مستعد لإتقان هذه المهارة؟ تابع إلى <bdi dir=\"ltr\" class=\"mx\">SkillHUB</bdi>.", "say": "Ready to master this skill? Continue to Skill Hub."}], "marks": {"s1.welcome": 0.6, "s2.here": 5.4, "s2.q": 6.808, "s2.find": 11.2, "s3.rule": 15.3, "s3.recip": 16.582, "s3.recip.mid": 18.121, "s3.formula": 19.804, "s3.formula.eq": 21.017, "s3.formula.frac": 21.495, "s3.nonzero": 23.263, "s3.pos": 24.96, "s4.solve": 30.4, "s4.step1": 32.875, "s4.write": 34.763, "s4.write.frac": 35.516, "s4.step2": 37.742, "s4.step2.expand": 39.353, "s4.eight": 40.814, "s4.result": 42.325, "s4.result.ans": 44.466, "s5.think": 50.4, "s5.wrong": 54.517, "s5.recip": 56.087, "s5.recip.sign": 58.714, "s5.positive": 60.349, "s6.turn": 65.4, "s6.pause": 68.619, "s6.apply": 75.3, "s6.apply.eq": 76.2, "s6.apply.frac": 76.863, "s6.nine": 78.108, "s6.nine.nine": 79.07, "s6.answer": 79.821, "s6.answer.ans": 80.926, "s6.recip": 81.835, "s7.close": 85.3}};
+
+(() => {
+'use strict';
+const TL = TIMELINE, TOTAL = TL.total, VERSION = '1.1.1';
+const $ = s => document.querySelector(s);
+const player=$('#player'), stage=$('#stage'), wrap=$('#stagewrap'), capEl=$('#cap'), capPanel=$('#capPanel'), chip=$('#chip'), hdr=$('#hdr'), poster=$('#poster'), bufEl=$('#buf');
+const audio=$('#narr'), bPlay=$('#bPlay'), bBig=$('#bBig'), bRestart=$('#bRestart'), bMute=$('#bMute'), volEl=$('#vol'), bFull=$('#bFull'), seg=$('#seg');
+const barEl=$('#bar'), fillEl=$('#fill'), knobEl=$('#knob'), tcur=$('#tcur'), tdur=$('#tdur'), snameEl=$('#sname'), msgEl=$('#msg');
+const ring=$('#ring'), tnum=$('#tnum');
+const POSTER_T = 4.0;
+const fmt = x => { x = Math.max(0, Math.floor(x)); return Math.floor(x/60) + ':' + String(x%60).padStart(2,'0'); };
+const clamp = (x,a,b) => Math.min(b, Math.max(a, x));
+tdur.textContent = fmt(TOTAL); barEl.setAttribute('aria-valuemax', TOTAL);
+
+/* ---- timeline wiring ---- */
+const scenes = TL.scenes.map(s => ({...s, el: document.getElementById(s.id)}));
+const sceneAt = t => scenes.find(s => t >= s.start && t < s.end) || scenes[scenes.length-1];
+const timed = [...document.querySelectorAll('[data-at],[data-cue]')].map(el => {
+  const sc = scenes.find(s => s.el === el.closest('.scene')); let abs;
+  if (el.dataset.cue != null) { const base = TL.marks[el.dataset.cue]; if (base === undefined) { console.warn('KLEVRO: unknown cue', el.dataset.cue); abs = sc.start; } else abs = base + (parseFloat(el.dataset.dt) || 0); }
+  else abs = sc.start + parseFloat(el.dataset.at);
+  return { el, on:false, abs, off: el.dataset.until != null ? sc.start + parseFloat(el.dataset.until) : Infinity };
+});
+scenes.forEach(s => { if (s.start > 0) { const i = document.createElement('i'); i.className = 'tick'; i.style.left = (s.start/TOTAL*100) + '%'; barEl.insertBefore(i, knobEl); } });
+
+/* ---- layout: landscape 1920x1080 or portrait 1080x1440 ---- */
+let portrait = null;
+function layout() {
+  const p = window.innerWidth / window.innerHeight < 0.9;
+  if (p !== portrait) { portrait = p; stage.classList.toggle('p', p); player.classList.toggle('pm', p); }
+  const r = wrap.getBoundingClientRect(), W = p ? 1080 : 1920, H = p ? 1440 : 1080;
+  stage.style.setProperty('--s', Math.max(.05, Math.min(r.width / W, r.height / H)));
+}
+new ResizeObserver(layout).observe(wrap); window.addEventListener('resize', layout); window.addEventListener('orientationchange', () => setTimeout(layout, 120)); layout();
+
+/* ---- captions: OFF / EN / AR (switching never touches playback) ---- */
+let ccLang = 'en', shownCue, shownHTML = null;
+function setCC(l) {
+  ccLang = l; player.classList.toggle('cc-off', l === 'off');
+  seg.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b.dataset.cc === l)));
+  const dir = l === 'ar' ? 'rtl' : 'ltr'; [capEl, capPanel].forEach(e => { e.dir = dir; e.lang = l === 'ar' ? 'ar' : 'en'; });
+  shownHTML = null; paintCue(shownCue);
+}
+function paintCue(c) {
+  const html = c && ccLang !== 'off' ? c[ccLang] : '';
+  if (html === shownHTML) return; shownHTML = html;
+  capEl.innerHTML = html; capPanel.innerHTML = html; capEl.classList.toggle('show', !!html);
+}
+seg.addEventListener('click', e => { const b = e.target.closest('button[data-cc]'); if (b) setCC(b.dataset.cc); });
+
+/* ---- rendering: a pure function of time, so pause, seek and restart are exact ---- */
+const RC = 2*Math.PI*100; ring.style.strokeDasharray = RC;
+const s6 = scenes.find(s => s.id === 's6');
+let shownScene = null, lastSec = -1;
+function render(t, isPoster) {
+  for (const it of timed) { const on = t >= it.abs && t < it.off; if (on !== it.on) { it.on = on; it.el.classList.toggle('on', on); } }
+  const sc = sceneAt(t);
+  if (sc !== shownScene) {
+    shownScene = sc; scenes.forEach(s => s.el.classList.toggle('on', s === sc));
+    const topic = sc.el.dataset.topic || ''; hdr.classList.toggle('on', !!topic); if (topic) chip.textContent = topic;
+    snameEl.textContent = sc.name;
+  }
+  if (s6) { const a = s6.start + 5, p = clamp((t - a)/5, 0, 1); ring.style.strokeDashoffset = RC*p; tnum.textContent = Math.max(1, Math.ceil(5 - (t - a))); }
+  let cue = null; if (!isPoster) for (const c of TL.cues) if (t >= c.start - .05 && t < c.end + .45) cue = c;
+  if (cue !== shownCue) { shownCue = cue; paintCue(cue); }
+  if (!isPoster) {
+    fillEl.style.transform = 'scaleX(' + (t/TOTAL) + ')'; knobEl.style.left = (t/TOTAL*100) + '%';
+    const sec = Math.floor(t); if (sec !== lastSec) { lastSec = sec; tcur.textContent = fmt(t); barEl.setAttribute('aria-valuenow', sec); barEl.setAttribute('aria-valuetext', fmt(t) + ' of ' + fmt(TOTAL)); }
+  }
+}
+
+/* ---- audio: the MP3 is the master clock. If it cannot play, a timer takes over and captions continue. ---- */
+let audioMode = 'pending';           // 'pending' | 'ok' | 'blocked' (requires retry)
+let t = 0, playing = false, idle = true, ended = false, scrubbing = false, buffering = false, pendingSeek = null, last = performance.now();
+let volOK = true; try { const v0 = audio.volume; audio.volume = .5; volOK = Math.abs(audio.volume - .5) < .01; audio.volume = v0; } catch (e) { volOK = false; }
+if (!volOK) { volEl.hidden = true; bMute.title = 'Mute / unmute (use your device volume buttons to change loudness)'; }
+function setAudioTime(x) { try { if (audio.readyState >= 1) { audio.currentTime = x; pendingSeek = null; } else pendingSeek = x; } catch (e) { pendingSeek = x; } }
+audio.addEventListener('loadedmetadata', () => { if (pendingSeek != null) { try { audio.currentTime = pendingSeek; } catch (e) {} pendingSeek = null; } });
+audio.addEventListener('playing', () => { audioMode = 'ok'; buffering = false; if (!playing && !idle && !ended && !scrubbing) { playing = true; setButtons(); } });
+audio.addEventListener('pause', () => { if (scrubbing || ended || audio.ended) return; if (playing && audioMode === 'ok' && audio.paused) { playing = false; setButtons(); } });
+audio.addEventListener('waiting', () => { buffering = true; });
+audio.addEventListener('canplay', () => { buffering = false; });
+audio.addEventListener('ended', () => { if (playing) finish(); });
+audio.addEventListener('error', () => audioOff('Narration could not load. Tap Retry sound, or Open MP3 to check your browser.'));
+function audioOff(m) { audioMode = 'blocked'; buffering = false; playing = false; audio.pause(); setButtons(); flash(m, true); }
+function flash(m, persistent=false) { msgEl.textContent = m; msgEl.hidden = false; clearTimeout(flash.k); if (!persistent) flash.k = setTimeout(() => msgEl.hidden = true, 7000); }
+let playAttempt = 0;
+function startAudio() {
+  const ticket = ++playAttempt;
+  try {
+    if (audioMode === 'blocked' || audio.error) {
+      audioMode = 'pending'; pendingSeek = t; audio.load();
+    }
+    // Called synchronously by the user's Play/Retry click; never rely on autoplay.
+    const pr = audio.play();
+    if (pr && pr.then) pr.then(() => {
+      if (ticket === playAttempt && playing) { msgEl.hidden = true; buffering = false; }
+    }).catch(err => {
+      if (ticket !== playAttempt || !playing) return;
+      if (err && err.name === 'AbortError') { if (!scrubbing) audioOff('Audio was interrupted. Tap Retry sound.'); return; }
+      audioOff(err && err.name === 'NotAllowedError'
+        ? 'Your browser blocked narration. Tap Retry sound or open this page in Chrome or Safari.'
+        : 'Narration could not start. Tap Retry sound or Open MP3.');
+    });
+  } catch (err) { audioOff('Narration could not start. Tap Retry sound or Open MP3.'); }
+}
+function setMuted(m) { audio.muted = m; bMute.setAttribute('aria-pressed', String(m)); bMute.setAttribute('aria-label', m ? 'Unmute' : 'Mute'); $('#icVol').hidden = m; $('#icMute').hidden = !m; }
+bMute.onclick = () => { setMuted(!audio.muted); if (audio.muted === false && audio.volume === 0) { audio.volume = .8; volEl.value = .8; } };
+volEl.addEventListener('input', () => { const v = parseFloat(volEl.value); audio.volume = v; if (v > 0 && audio.muted) setMuted(false); if (v === 0) setMuted(true); });
+
+/* ---- transport ---- */
+function setButtons() {
+  $('#icPlay').hidden = playing; $('#icPause').hidden = !playing;
+  const label = playing ? 'Pause' : (ended ? 'Replay' : (idle || t < .05 ? 'Play' : 'Resume'));
+  $('#playLbl').textContent = label; bPlay.setAttribute('aria-label', label); poster.classList.toggle('off', !idle);
+}
+function seek(x) { t = clamp(x, 0, TOTAL - .02); idle = false; ended = false; setAudioTime(t); render(t); setButtons(); }
+function play() {
+  if (ended || idle || t >= TOTAL - .05) { t = 0; setAudioTime(0); }
+  idle = false; ended = false; playing = true; last = performance.now(); setButtons(); startAudio();
+}
+function pause() { ++playAttempt; playing = false; audio.pause(); setButtons(); }
+function restart() { t = 0; setAudioTime(0); idle = false; ended = false; play(); }
+function finish() { playing = false; ended = true; t = TOTAL; audio.pause(); setButtons(); }
+const toggle = () => playing ? pause() : play();
+bPlay.onclick = toggle; bBig.onclick = e => { e.stopPropagation(); play(); }; bRestart.onclick = restart;
+$('#bSound').onclick = () => {
+  ++playAttempt; audio.pause(); setMuted(false);
+  if (volOK) { audio.volume = 1; volEl.value = 1; }
+  audioMode = 'blocked'; play();
+};
+stage.addEventListener('click', e => { if (!e.target.closest('.playbig')) toggle(); });
+document.addEventListener('visibilitychange', () => { if (document.hidden && playing) pause(); });
+window.addEventListener('pagehide', () => { if (playing) pause(); });
+
+/* progress bar: tap, drag, keys (audio is paused while dragging and resumes on release) */
+let wasPlaying = false;
+const seekEv = e => { const r = barEl.getBoundingClientRect(); seek(clamp((e.clientX - r.left)/r.width, 0, 1) * TOTAL); };
+barEl.addEventListener('pointerdown', e => { scrubbing = true; wasPlaying = playing; if (playing) audio.pause(); barEl.setPointerCapture(e.pointerId); seekEv(e); });
+barEl.addEventListener('pointermove', e => { if (scrubbing) seekEv(e); });
+const endScrub = () => { if (!scrubbing) return; scrubbing = false; if (wasPlaying && !ended) { last = performance.now(); startAudio(); } };
+barEl.addEventListener('pointerup', endScrub); barEl.addEventListener('pointercancel', endScrub);
+barEl.addEventListener('keydown', e => { const k = e.key; if (k === 'ArrowRight') seek(t + 5); else if (k === 'ArrowLeft') seek(t - 5); else if (k === 'Home') seek(0); else if (k === 'End') seek(TOTAL - .5); else return; e.preventDefault(); });
+
+/* fullscreen: native API where it exists, otherwise fill the page (iPhone Safari, restricted iframes) */
+let pseudoFS = false;
+const nativeFS = () => document.fullscreenElement || document.webkitFullscreenElement;
+async function toggleFS() {
+  try {
+    if (nativeFS()) { await (document.exitFullscreen || document.webkitExitFullscreen).call(document); return; }
+    if (pseudoFS) { pseudoFS = false; player.classList.remove('fs'); layout(); return; }
+    const req = player.requestFullscreen || player.webkitRequestFullscreen;
+    if (req && (document.fullscreenEnabled || document.webkitFullscreenEnabled)) { await req.call(player); return; }
+  } catch (e) { /* fall through to page-fill mode */ }
+  pseudoFS = true; player.classList.add('fs'); layout();
+}
+bFull.onclick = toggleFS;
+['fullscreenchange', 'webkitfullscreenchange'].forEach(ev => document.addEventListener(ev, () => setTimeout(layout, 80)));
+
+/* keyboard */
+document.addEventListener('keydown', e => {
+  if (e.ctrlKey || e.metaKey || e.altKey) return;
+  const k = e.key.toLowerCase();
+  if (k === 'escape' && pseudoFS) { toggleFS(); return; }
+  if (e.target.closest('button,input,.bar')) return;
+  if (k === ' ' || k === 'k') { e.preventDefault(); toggle(); } else if (k === 'r') restart(); else if (k === 'f') toggleFS(); else if (k === 'm') bMute.click();
+  else if (k === 'c') setCC({ off: 'en', en: 'ar', ar: 'off' }[ccLang]); else if (k === 'arrowright') seek(t + 5); else if (k === 'arrowleft') seek(t - 5);
+});
+
+/* lock-screen / media-key controls where supported */
+try { if ('mediaSession' in navigator) {
+  navigator.mediaSession.metadata = new MediaMetadata({ title: TL.title, artist: 'KLEVRO', album: 'KLEVRO AI Microlearning', artwork: [{ src: 'assets/img/logo.webp', sizes: '453x550', type: 'image/webp' }] });
+  navigator.mediaSession.setActionHandler('play', play); navigator.mediaSession.setActionHandler('pause', pause);
+  navigator.mediaSession.setActionHandler('seekto', d => seek(d.seekTime || 0));
+} } catch (e) {}
+
+/* ---- main loop ---- */
+let bufTimer = 0;
+function frame(now) {
+  const dt = Math.min(.1, (now - last)/1000); last = now;
+  if (playing && !scrubbing) {
+    if (audioMode === 'ok') { if (!audio.paused) t = Math.min(TOTAL, audio.currentTime); }
+    // Do not advance scenes on a silent fallback; retry keeps narration synchronized.
+    if (t >= TOTAL - .03 && (audio.ended || audio.currentTime >= TOTAL - .03)) finish();
+  }
+  const showBuf = playing && !scrubbing && (buffering || audioMode === 'pending') && audioMode !== 'blocked';
+  bufTimer = showBuf ? bufTimer + dt : 0; bufEl.classList.toggle('on', bufTimer > .4);
+  if (idle) render(POSTER_T, true); else render(t);
+  requestAnimationFrame(frame);
+}
+setCC('en'); setMuted(false); render(POSTER_T, true); setButtons();
+requestAnimationFrame(() => requestAnimationFrame(() => stage.classList.remove('boot')));
+requestAnimationFrame(frame);
+window.KlevroPlayer = { version: VERSION, seek, play, pause, restart, setCC, TIMELINE: TL,
+  state: () => ({ t, audioT: audio.currentTime, audioPaused: audio.paused, audioMode, playing, ended, idle, cc: ccLang, muted: audio.muted, volume: audio.volume, portrait, scene: shownScene && shownScene.id, caption: capEl.textContent }) };
+})();
+</script>
+</body>
+</html>
