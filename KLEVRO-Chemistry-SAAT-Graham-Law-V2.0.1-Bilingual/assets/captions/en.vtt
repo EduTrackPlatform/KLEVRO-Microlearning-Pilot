@@ -1,0 +1,77 @@
+WEBVTT
+
+1
+00:00:00.600 --> 00:00:03.975
+Welcome to <bdi dir="ltr" class="mx">KLEVRO</bdi>. Understanding Graham’s Law of Effusion.
+
+2
+00:00:05.400 --> 00:00:06.313
+Here is a puzzle.
+
+3
+00:00:06.800 --> 00:00:08.934
+Why does helium effuse faster than methane?
+
+4
+00:00:10.400 --> 00:00:14.004
+Same temperature. Same tiny opening. So what is different?
+
+5
+00:00:15.200 --> 00:00:17.832
+Effusion is gas escaping through a tiny opening.
+
+6
+00:00:18.052 --> 00:00:21.085
+At the same temperature, lighter molecules move faster.
+
+7
+00:00:21.305 --> 00:00:25.832
+Graham’s law: rA / rB = √(MB / MA)
+
+8
+00:00:26.100 --> 00:00:29.569
+Rate is inversely proportional to the square root of molar mass.
+
+9
+00:00:30.400 --> 00:00:34.967
+Example: helium is 4 g/mol. Methane is 16 g/mol.
+
+10
+00:00:35.187 --> 00:00:40.715
+Set up the ratio: rHe / rCH4 = √(16 / 4)
+
+11
+00:00:40.935 --> 00:00:44.230
+16 / 4 = 4, and √(4) = 2.
+
+12
+00:00:44.450 --> 00:00:47.101
+So helium effuses at twice the rate of methane.
+
+13
+00:00:50.400 --> 00:00:54.766
+A common mistake: treating the rate as directly proportional to molar mass.
+
+14
+00:00:54.986 --> 00:00:59.179
+That is wrong. Lighter gases are faster, so the ratio must be inverted,
+
+15
+00:00:59.400 --> 00:01:02.826
+and square-rooted, since kinetic energy depends on speed squared.
+
+16
+00:01:05.300 --> 00:01:11.292
+Your turn. Compare helium (4 g/mol) with oxygen (32 g/mol). How much faster is helium?
+
+17
+00:01:17.000 --> 00:01:20.205
+√(32 / 4) = √(8),
+
+18
+00:01:20.425 --> 00:01:24.774
+which is about 2.83. So helium is 2.83 times faster.
+
+19
+00:01:25.400 --> 00:01:26.904
+Keep Learning. Keep Growing.

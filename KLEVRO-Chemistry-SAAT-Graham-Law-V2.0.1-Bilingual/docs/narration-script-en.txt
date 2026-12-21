@@ -1,0 +1,60 @@
+KLEVRO | Understanding Graham’s Law of Effusion | English narration script
+Timestamps are seconds into the lesson (measured from narration-en.mp3).
+
+[  0.60 -   3.98] (s1.welcome)
+   spoken : Welcome to Klevro. Understanding Graham's law of effusion.
+   caption: Welcome to <bdi dir="ltr" class="mx">KLEVRO</bdi>. Understanding Graham’s Law of Effusion.
+[  5.40 -   6.31] (s2.puzzle)
+   spoken : Here is a puzzle.
+   caption: Here is a puzzle.
+[  6.80 -   8.93] (s2.q)
+   spoken : Why does helium effuse faster than methane?
+   caption: Why does helium effuse faster than methane?
+[ 10.40 -  14.00] (s2.same)
+   spoken : Same temperature. Same tiny opening. So what is different?
+   caption: Same temperature. Same tiny opening. So what is different?
+[ 15.20 -  17.83] (s3.eff)
+   spoken : Effusion is gas escaping through a tiny opening.
+   caption: Effusion is gas escaping through a tiny opening.
+[ 18.05 -  21.09] (s3.temp)
+   spoken : At the same temperature, lighter molecules move faster.
+   caption: At the same temperature, lighter molecules move faster.
+[ 21.30 -  25.83] (s3.law)
+   spoken : Graham's law: R A over R B equals the square root of M B over M A.
+   caption: Graham’s law: rA / rB = √(MB / MA)
+[ 26.10 -  29.57] (s3.inv)
+   spoken : Rate is inversely proportional to the square root of molar mass.
+   caption: Rate is inversely proportional to the square root of molar mass.
+[ 30.40 -  34.97] (s4.ex)
+   spoken : Example: helium is 4 grams per mole. Methane is 16 grams per mole.
+   caption: Example: helium is 4 g/mol. Methane is 16 g/mol.
+[ 35.19 -  40.72] (s4.set)
+   spoken : Set up the ratio: R helium over R methane equals the square root of 16 over 4.
+   caption: Set up the ratio: rHe / rCH4 = √(16 / 4)
+[ 40.94 -  44.23] (s4.calc)
+   spoken : Sixteen over four is four, and the square root of four is two.
+   caption: 16 / 4 = 4, and √(4) = 2.
+[ 44.45 -  47.10] (s4.res)
+   spoken : So helium effuses at twice the rate of methane.
+   caption: So helium effuses at twice the rate of methane.
+[ 50.40 -  54.77] (s5.think)
+   spoken : A common mistake: treating the rate as directly proportional to molar mass.
+   caption: A common mistake: treating the rate as directly proportional to molar mass.
+[ 54.99 -  59.18] (s5.wrong)
+   spoken : That is wrong. Lighter gases are faster, so the ratio must be inverted,
+   caption: That is wrong. Lighter gases are faster, so the ratio must be inverted,
+[ 59.40 -  62.83] (s5.sqrt)
+   spoken : and square-rooted, since kinetic energy depends on speed squared.
+   caption: and square-rooted, since kinetic energy depends on speed squared.
+[ 65.30 -  71.29] (s6.turn)
+   spoken : Your turn. Compare helium, 4 grams per mole, with oxygen, 32. How much faster is helium?
+   caption: Your turn. Compare helium (4 g/mol) with oxygen (32 g/mol). How much faster is helium?
+[ 77.00 -  80.20] (s6.set)
+   spoken : The square root of 32 over 4 is the square root of 8,
+   caption: √(32 / 4) = √(8),
+[ 80.42 -  84.77] (s6.ans)
+   spoken : which is about 2.83. So helium is 2.83 times faster.
+   caption: which is about 2.83. So helium is 2.83 times faster.
+[ 85.40 -  86.90] (s7.close)
+   spoken : Keep learning. Keep growing.
+   caption: Keep Learning. Keep Growing.
